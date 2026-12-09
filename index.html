@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hire Alea. — UI/UX Designer &amp; Product Designer Portfolio</title>
+  <meta name="description" content="Portfolio of Alea Ferguson, UI/UX &amp; Product Designer crafting intuitive websites, mobile apps, and brand identities.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- 1. Navbar -->
+  <header class="site-header" id="top">
+    <div class="container navbar">
+      <a href="#home" class="logo" aria-label="Hire Alea Home">
+        Hire Alea<span class="logo__dot">.</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+      >
+        <span class="nav-toggle__line"></span>
+        <span class="nav-toggle__line"></span>
+        <span class="nav-toggle__line"></span>
+      </button>
+
+      <nav class="nav" id="primary-navigation" aria-label="Primary Navigation">
+        <ul class="nav__list">
+          <li><a href="#home" class="nav__link">HOME</a></li>
+          <li><a href="#about" class="nav__link">ABOUT</a></li>
+          <li class="nav__item--has-caret">
+            <a href="#services" class="nav__link">
+              SERVICES
+              <svg class="nav__caret" width="10" height="10" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                <path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </li>
+          <li class="nav__item--has-caret">
+            <a href="#works" class="nav__link">
+              PAGES
+              <svg class="nav__caret" width="10" height="10" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                <path d="M2.5 4.5L6 8L9.5 4.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </li>
+          <li><a href="#contact" class="nav__link nav__link--accent">CONTACT ME</a></li>
+        </ul>
+        <a href="#contact" class="btn btn--primary nav__cta">LET'S CHAT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 2. Hero -->
+    <section class="hero gradient-wave" id="home">
+      <div class="container">
+        <div class="hero__grid">
+          <div class="hero__content reveal">
+            <p class="hero__eyebrow">Welcome to Alea's World</p>
+            <h1 class="hero__title">Bringing Ideas to Life, One Design at a Time</h1>
+            <p class="hero__desc">
+              I craft intuitive digital products, engaging interfaces, and memorable brand identities that help ambitious teams turn bold ideas into reality.
+            </p>
+            <a href="#contact" class="btn btn--primary btn--with-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M10 9L14 12L10 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span>HIRE ME</span>
+            </a>
+          </div>
+
+          <div class="hero__visual reveal">
+            <div class="hero__frame">
+              <div class="hero__backdrop" aria-hidden="true"></div>
+              <img
+                src="assets/images/foto-profil.jpg"
+                onerror="this.onerror=null;this.src='https://picsum.photos/seed/profil/600/700'"
+                alt="Portrait of Alea Ferguson"
+                class="hero__photo img-person"
+              >
+              <div class="status-card">
+                <img
+                  src="assets/images/foto-profil.jpg"
+                  onerror="this.onerror=null;this.src='https://picsum.photos/seed/profil/600/700'"
+                  alt="Alea Ferguson avatar"
+                  class="status-card__avatar img-person"
+                >
+                <div class="status-card__info">
+                  <strong class="status-card__name">Alea Ferguson</strong>
+                  <span class="status-card__role">
+                    <span class="status-card__dot" aria-hidden="true"></span>
+                    Available for freelance work
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project Statistic Card -->
+        <div class="stats-card-wrap reveal">
+          <div class="orb-accent orb-accent--hero" aria-hidden="true"></div>
+          <div class="stats-card">
+            <div class="stats-card__intro">
+              <h2 class="stats-card__title">Project Statistic</h2>
+              <p class="stats-card__desc">
+                Over seven years of hands-on design collaboration with startups, agencies, and global product teams.
+              </p>
+            </div>
+            <div class="stats-card__metrics">
+              <div class="stat-item">
+                <strong class="stat-item__value">120+</strong>
+                <span class="stat-item__label">Website Design</span>
+              </div>
+              <div class="stat-item">
+                <strong class="stat-item__value">80+</strong>
+                <span class="stat-item__label">Mobile App</span>
+              </div>
+              <div class="stat-item">
+                <strong class="stat-item__value">260+</strong>
+                <span class="stat-item__label">Brand Identity</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. About -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="about__grid reveal">
+          <div class="about__heading-col">
+            <p class="eyebrow">
+              <span class="pink-dot" aria-hidden="true"></span>
+              Get to Know Alea
+            </p>
+            <h2 class="section-title section-title--plain">The Story Behind the Designs</h2>
+          </div>
+          <div class="about__text-col">
+            <p>
+              My journey in design started with a simple curiosity about how people interact with everyday tools. Over the years, that curiosity grew into a focused practice balancing visual storytelling, usability research, and scalable design systems that empower engineering teams.
+            </p>
+            <p>
+              Whether shaping a new mobile experience from scratch or refining an established web platform, I believe great design stays calm, purposeful, and human. Every pixel is an opportunity to remove friction and create moments of clarity for the people using your product.
+            </p>
+          </div>
+        </div>
+
+        <!-- 4. Client Logos -->
+        <div class="clients reveal" aria-label="Trusted client partners">
+          <div class="clients__list">
+            <div class="client-logo">
+              <svg width="130" height="36" viewBox="0 0 130 36" fill="none" role="img" aria-label="Ultra Music">
+                <path d="M18 8C12 13 12 23 18 28" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                <path d="M112 8C118 13 118 23 112 28" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                <text x="65" y="16" text-anchor="middle" fill="currentColor" font-size="11" font-weight="800" letter-spacing="1.2">ULTRA</text>
+                <text x="65" y="27" text-anchor="middle" fill="currentColor" font-size="7.5" font-weight="600" letter-spacing="1.5">MUSIC</text>
+              </svg>
+            </div>
+            <div class="client-logo">
+              <svg width="132" height="36" viewBox="0 0 132 36" fill="none" role="img" aria-label="Logoipsum Partner 1">
+                <rect x="8" y="8" width="10" height="10" rx="1.5" fill="currentColor"/>
+                <circle cx="25" cy="13" r="5" fill="currentColor" opacity="0.65"/>
+                <polygon points="38,8 44,11 44,16 38,19 32,16 32,11" fill="currentColor" opacity="0.45"/>
+                <text x="8" y="30" fill="currentColor" font-size="11" font-weight="700">logoipsum</text>
+              </svg>
+            </div>
+            <div class="client-logo">
+              <svg width="136" height="36" viewBox="0 0 136 36" fill="none" role="img" aria-label="Logoipsum Partner 2">
+                <ellipse cx="68" cy="18" rx="46" ry="13" stroke="currentColor" stroke-width="1.6"/>
+                <ellipse cx="68" cy="18" rx="40" ry="9" stroke="currentColor" stroke-width="1"/>
+                <text x="68" y="22" text-anchor="middle" fill="currentColor" font-size="11" font-weight="800">logoipsum</text>
+              </svg>
+            </div>
+            <div class="client-logo">
+              <svg width="110" height="36" viewBox="0 0 110 36" fill="none" role="img" aria-label="Logoipsum Partner 3">
+                <circle cx="55" cy="18" r="14" stroke="currentColor" stroke-width="1.6"/>
+                <circle cx="55" cy="18" r="9" stroke="currentColor" stroke-width="1.2" stroke-dasharray="2 2"/>
+                <text x="55" y="20" text-anchor="middle" fill="currentColor" font-size="5.5" font-weight="700">STUDIO</text>
+              </svg>
+            </div>
+            <div class="client-logo">
+              <svg width="142" height="36" viewBox="0 0 142 36" fill="none" role="img" aria-label="QC Power Module">
+                <rect x="6" y="7" width="32" height="22" rx="4" fill="currentColor" opacity="0.85"/>
+                <text x="22" y="22" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="800">QC</text>
+                <text x="45" y="16" fill="currentColor" font-size="10" font-weight="800" letter-spacing="0.8">POWER</text>
+                <text x="45" y="26" fill="currentColor" font-size="7" font-weight="600" letter-spacing="0.8">ENERGY MODULE</text>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Professional Experience -->
+    <section class="section experience" id="experience">
+      <div class="container">
+        <h2 class="section-title reveal">
+          <span class="pink-dot" aria-hidden="true"></span>
+          Professional Experience
+        </h2>
+
+        <div class="experience__list reveal">
+          <div class="experience__row">
+            <span class="experience__role">Senior UI/UX Designer</span>
+            <div class="experience__meta">
+              <span class="pill-tag">CREATIVE MINDS STUDIO</span>
+              <span class="pill-tag">2022 - PRESENT</span>
+            </div>
+          </div>
+          <div class="experience__row">
+            <span class="experience__role">Lead Product Designer</span>
+            <div class="experience__meta">
+              <span class="pill-tag">INNOVA LABS</span>
+              <span class="pill-tag">2020 - 2022</span>
+            </div>
+          </div>
+          <div class="experience__row">
+            <span class="experience__role">UI Designer</span>
+            <div class="experience__meta">
+              <span class="pill-tag">PIXEL CRAFT AGENCY</span>
+              <span class="pill-tag">2018 - 2020</span>
+            </div>
+          </div>
+          <div class="experience__row">
+            <span class="experience__role">Graphic Designer</span>
+            <div class="experience__meta">
+              <span class="pill-tag">ARTISTIC SOLUTIONS</span>
+              <span class="pill-tag">2017 - 2018</span>
+            </div>
+          </div>
+          <div class="experience__row">
+            <span class="experience__role">Junior UI/UX Designer</span>
+            <div class="experience__meta">
+              <span class="pill-tag">DESIGNHUB</span>
+              <span class="pill-tag">2016 - 2017</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Skills -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <h2 class="section-title reveal">
+          <span class="pink-dot" aria-hidden="true"></span>
+          Skills
+        </h2>
+
+        <div class="skills__grid reveal">
+          <p class="skills__desc">
+            A multidisciplinary toolkit built around research-backed user flows, rapid prototyping, visual hierarchy, and cohesive design systems ready for production handoff.
+          </p>
+          <div class="skills__tags">
+            <span class="pill-tag">USER INTERFACE</span>
+            <span class="pill-tag">USER EXPERIENCE</span>
+            <span class="pill-tag">WIREFRAMING</span>
+            <span class="pill-tag">INTERACTION DESIGN</span>
+            <span class="pill-tag">ADOBE XD</span>
+            <span class="pill-tag">DESIGN SYSTEMS DEVELOPMENT</span>
+            <span class="pill-tag">USABILITY TESTING</span>
+            <span class="pill-tag">VISUAL DESIGN</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Services Offered -->
+    <section class="section services gradient-wave" id="services">
+      <div class="container">
+        <div class="services__header reveal">
+          <h2 class="section-title section-title--white">
+            <span class="pink-dot pink-dot--ring" aria-hidden="true"></span>
+            Services Offered
+          </h2>
+          <a href="#contact" class="btn btn--white btn--with-icon">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/>
+              <path d="M10 9L14 12L10 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span>HIRE ME</span>
+          </a>
+        </div>
+
+        <div class="services__grid">
+          <article class="service-card reveal">
+            <div class="service-card__media">
+              <img
+                src="assets/images/layanan-1.jpg"
+                onerror="this.onerror=null;this.src='https://picsum.photos/seed/layanan1/800/600'"
+                alt="UI Design interface prototypes"
+              >
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">UI Design</h3>
+              <p class="service-card__desc">
+                Clean, accessible interfaces for web and mobile apps built with scalable component libraries.
+              </p>
+              <a href="#works" class="service-card__link">KNOW MORE</a>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__media">
+              <img
+                src="assets/images/layanan-2.jpg"
+                onerror="this.onerror=null;this.src='https://picsum.photos/seed/layanan2/800/600'"
+                alt="Graphic Design brand sketches and wireframes"
+              >
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Graphic Design</h3>
+              <p class="service-card__desc">
+                Cohesive brand identities, typography systems, and visual assets that stand out across channels.
+              </p>
+              <a href="#works" class="service-card__link">KNOW MORE</a>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__media">
+              <img
+                src="assets/images/layanan-3.jpg"
+                onerror="this.onerror=null;this.src='https://picsum.photos/seed/layanan3/800/600'"
+                alt="Web Development laptop coding workspace"
+              >
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Web Development</h3>
+              <p class="service-card__desc">
+                Responsive, fast-loading front-end implementation bringing approved designs smoothly to life.
+              </p>
+              <a href="#works" class="service-card__link">KNOW MORE</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Selected Works -->
+    <section class="section works" id="works">
+      <div class="container">
+        <header class="section-header section-header--center reveal">
+          <p class="eyebrow">
+            <span class="pink-dot" aria-hidden="true"></span>
+            Portfolio
+          </p>
+          <h2 class="section-title section-title--plain">Selected Works</h2>
+        </header>
+
+        <div class="works__list">
+          <article class="work-item reveal">
+            <div class="work-item__content">
+              <div class="work-item__tags">
+                <span class="pill-tag">2023</span>
+                <span class="pill-tag">FUTURE VISION</span>
+              </div>
+              <h3 class="work-item__title">Interactive Dashboard for Analytics</h3>
+              <p class="work-item__desc">
+                Redesigned an enterprise reporting workspace to surface key growth metrics at a glance, reducing daily report preparation time by streamlining filters, charts, and team collaboration views.
+              </p>
+              <dl class="work-item__specs">
+                <div class="work-item__spec">
+                  <dt>Role</dt>
+                  <dd>Lead Web Developer</dd>
+                </div>
+                <div class="work-item__spec">
+                  <dt>Company</dt>
+                  <dd>Tech Innovators Ltd.</dd>
+                </div>
+                <div class="work-item__spec work-item__spec--details">
+                  <dt>Details</dt>
+                  <dd>
+                    <button
+                      type="button"
+                      class="work-detail-toggle"
+                      aria-expanded="false"
+                      aria-controls="work-detail-1"
+                      aria-label="Toggle project details for Interactive Dashboard for Analytics"
+                    >+</button>
+                  </dd>
+                </div>
+              </dl>
+              <p class="work-item__extra" id="work-detail-1" hidden>
+                Delivered modular design tokens, interactive data cards, and responsive layouts across desktop and tablet viewports.
+              </p>
+            </div>
+            <div class="work-item__media">
+              <img
+                src="assets/images/karya-1.jpg"
+                onerror="this.onerror=null;this.src='https://picsum.photos/seed/karya1/900/700'"
+                alt="Interactive Dashboard for Analytics UI preview"
+              >
+            </div>
+          </article>
+
+          <article class="work-item reveal">
+            <div class="work-item__content">
+              <div class="work-item__tags">
+                <span class="pill-tag">2022</span>
+                <span class="pill-tag">CREATIVE SOLUTIONS INC.</span>
+              </div>
+              <h3 class="work-item__title">E-commerce Website Revamp</h3>
+              <p class="work-item__desc">
+                Overhauled the storefront navigation, product comparison cards, and checkout flow to create an effortless shopping journey with clearer pricing and higher mobile conversion rates.
+              </p>
+              <dl class="work-item__specs">
+                <div class="work-item__spec">
+                  <dt>Role</dt>
+                  <dd>UI Designer</dd>
+                </div>
+                <div class="work-item__spec">
+                  <dt>Company</dt>
+                  <dd>Creative Solutions Inc.</dd>
+                </div>
+                <div class="work-item__spec work-item__spec--details">
+                  <dt>Details</dt>
+                  <dd>
+                    <button
+                      type="button"
+                      class="work-detail-toggle"
+                      aria-expanded="false"
+                      aria-controls="work-detail-2"
+                      aria-label="Toggle project details for E-commerce Website Revamp"
+                    >+</button>
+                  </dd>
+                </div>
+              </dl>
+              <p class="work-item__extra" id="work-detail-2" hidden>
+                Conducted usability testing with 24 shoppers and unified the mobile cart experience into a clean two-step checkout.
+              </p>
+            </div>
+            <div class="work-item__media">
+              <img
+                src="assets/images/karya-2.jpg"
+                onerror="this.onerror=null;this.src='https://picsum.photos/seed/karya2/900/700'"
+                alt="E-commerce Website Revamp UI preview"
+              >
+            </div>
+          </article>
+        </div>
+
+        <div class="section-cta reveal">
+          <p class="section-cta__text">
+            Want to explore more case studies across SaaS, mobile apps, and brand design?
+          </p>
+          <a href="#contact" class="btn btn--primary">SEE ALL WORKS</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Pricing -->
+    <section class="section pricing" id="pricing">
+      <div class="container">
+        <header class="section-header section-header--center reveal">
+          <p class="eyebrow">
+            <span class="pink-dot" aria-hidden="true"></span>
+            Pricing Plans
+          </p>
+          <h2 class="section-title section-title--plain">Flexible Options for Your Needs</h2>
+        </header>
+
+        <div class="pricing__grid reveal">
+          <div class="pricing__media-wrap">
+            <img
+              src="assets/images/pricing.jpg"
+              onerror="this.onerror=null;this.src='https://picsum.photos/seed/pricing/800/800'"
+              alt="Tablet showcasing digital design workflow"
+              class="pricing__image"
+            >
+            <div class="orb-accent orb-accent--pricing" aria-hidden="true"></div>
+          </div>
+
+          <div class="pricing__plans">
+            <span class="pricing__badge">
+              <span class="pricing__badge-dot" aria-hidden="true"></span>
+              Services and Pricing Plans
+            </span>
+
+            <div class="pricing__cards">
+              <article class="pricing-card">
+                <div class="pricing-card__head">
+                  <h3 class="pricing-card__name">Basic Package</h3>
+                  <strong class="pricing-card__price">$500/mo</strong>
+                </div>
+                <p class="pricing-card__desc">
+                  Ideal for early-stage teams needing landing page design, wireframes, and weekly design feedback.
+                </p>
+              </article>
+
+              <article class="pricing-card">
+                <div class="pricing-card__head">
+                  <h3 class="pricing-card__name">Standard Package</h3>
+                  <strong class="pricing-card__price">$1,000/mo</strong>
+                </div>
+                <p class="pricing-card__desc">
+                  End-to-end UI/UX design, interactive prototypes, and reusable design system components.
+                </p>
+              </article>
+
+              <article class="pricing-card">
+                <div class="pricing-card__head">
+                  <h3 class="pricing-card__name">Premium Package</h3>
+                  <strong class="pricing-card__price">$2,000/mo</strong>
+                </div>
+                <p class="pricing-card__desc">
+                  Dedicated design and front-end development partner with priority turnaround and strategy calls.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-cta reveal">
+          <p class="section-cta__text">
+            Looking for a custom project scope or one-time design sprint tailored to your timeline?
+          </p>
+          <a href="#contact" class="btn btn--primary">SEE ALL PRICING</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. What Clients Say -->
+    <section class="section testimonials" id="testimonials">
+      <div class="container">
+        <h2 class="section-title reveal">
+          <span class="pink-dot" aria-hidden="true"></span>
+          What Clients Say
+        </h2>
+
+        <div class="testimonials__grid">
+          <article class="testimonial-card reveal">
+            <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+              <span aria-hidden="true">★★★★★</span>
+            </div>
+            <blockquote class="testimonial-card__quote">
+              “Alea transformed our complex analytics workflows into a clean, intuitive dashboard our customers love using every day. Her attention to detail is unmatched.”
+            </blockquote>
+            <div class="testimonial-card__author">
+              <img
+                src="assets/images/testimoni-1.jpg"
+                onerror="this.onerror=null;this.src='https://randomuser.me/api/portraits/women/44.jpg'"
+                alt="Adrienne Flatley"
+                class="testimonial-card__avatar img-person"
+              >
+              <div>
+                <strong class="testimonial-card__name">Adrienne Flatley</strong>
+                <span class="testimonial-card__role">CEO, Tech Innovators</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+              <span aria-hidden="true">★★★★★</span>
+            </div>
+            <blockquote class="testimonial-card__quote">
+              “Working with Alea felt effortless from day one. She listens closely, iterates quickly, and delivers design systems that make handoff to developers seamless.”
+            </blockquote>
+            <div class="testimonial-card__author">
+              <img
+                src="assets/images/testimoni-2.jpg"
+                onerror="this.onerror=null;this.src='https://randomuser.me/api/portraits/men/32.jpg'"
+                alt="Julie McCullough"
+                class="testimonial-card__avatar img-person"
+              >
+              <div>
+                <strong class="testimonial-card__name">Julie McCullough</strong>
+                <span class="testimonial-card__role">Product Manager, Future Vision</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal">
+            <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+              <span aria-hidden="true">★★★★★</span>
+            </div>
+            <blockquote class="testimonial-card__quote">
+              “Our e-commerce conversion rate jumped right after launch. Alea balanced brand personality with crystal-clear usability across every mobile and desktop screen.”
+            </blockquote>
+            <div class="testimonial-card__author">
+              <img
+                src="assets/images/testimoni-3.jpg"
+                onerror="this.onerror=null;this.src='https://randomuser.me/api/portraits/women/68.jpg'"
+                alt="Juana Herman"
+                class="testimonial-card__avatar img-person"
+              >
+              <div>
+                <strong class="testimonial-card__name">Juana Herman</strong>
+                <span class="testimonial-card__role">Founder, Startup Hub</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. Let's Talk -->
+    <section class="section lets-talk gradient-wave" id="contact">
+      <div class="container lets-talk__inner reveal">
+        <h2 class="lets-talk__title">
+          <span>Let's</span>
+          <span class="lets-talk__photo-pill">
+            <img
+              src="assets/images/foto-profil.jpg"
+              onerror="this.onerror=null;this.src='https://picsum.photos/seed/profil/600/700'"
+              alt="Alea Ferguson smiling"
+              class="img-person"
+            >
+          </span>
+          <span>Talk</span>
+        </h2>
+        <p class="lets-talk__desc">
+          Have a new product idea, website redesign, or brand refresh in mind? Let's collaborate and build something thoughtful together.
+        </p>
+        <a href="mailto:hello@hirealea.com?subject=Schedule%20a%20Discovery%20Call" class="btn btn--white btn--with-icon">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <rect x="3" y="5" width="18" height="16" rx="2.5" stroke="currentColor" stroke-width="1.8"/>
+            <path d="M3 10H21M8 3V6M16 3V6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+          <span>SCHEDULE A CALL</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- 12. Footer -->
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <a href="#home" class="logo logo--footer" aria-label="Hire Alea Back to Top">
+        Hire Alea<span class="logo__dot">.</span>
+      </a>
+      <p class="footer__desc">
+        Independent UI/UX &amp; Product Designer helping startups and modern brands craft meaningful digital experiences.
+      </p>
+
+      <div class="footer__socials" aria-label="Social Media Links">
+        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Facebook">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/>
+          </svg>
+        </a>
+        <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Twitter">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M22 5.8a8.49 8.49 0 0 1-2.36.64 4.13 4.13 0 0 0 1.81-2.27 8.21 8.21 0 0 1-2.61 1 4.1 4.1 0 0 0-7 3.74A11.64 11.64 0 0 1 3.39 4.6a4.1 4.1 0 0 0 1.27 5.47 4.07 4.07 0 0 1-1.86-.51v.05a4.1 4.1 0 0 0 3.29 4.02 4.1 4.1 0 0 1-1.85.07 4.11 4.11 0 0 0 3.83 2.84A8.22 8.22 0 0 1 2 18.29a11.62 11.62 0 0 0 6.29 1.84c7.55 0 11.68-6.25 11.68-11.67l-.01-.53A8.35 8.35 0 0 0 22 5.8z"/>
+          </svg>
+        </a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5C4.14 3.5 3.25 4.39 3.25 5.5C3.25 6.6 4.14 7.5 5.25 7.5C6.35 7.5 7.25 6.6 7.25 5.5C7.25 4.39 6.35 3.5 5.25 3.5ZM20.44 13.02C20.44 9.88 18.76 8.22 16.16 8.22C14.37 8.22 13.48 9.2 13.02 9.93V8.5H9.65C9.7 9.48 9.65 19.5 9.65 19.5H13.02V13.36C13.02 13.02 13.05 12.69 13.15 12.45C13.42 11.78 14.03 11.09 15.07 11.09C16.41 11.09 17.06 12.11 17.06 13.6V19.5H20.44V13.02Z"/>
+          </svg>
+        </a>
+        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="5"/>
+            <circle cx="12" cy="12" r="4"/>
+            <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none"/>
+          </svg>
+        </a>
+      </div>
+
+      <div class="footer__actions">
+        <a href="mailto:hello@hirealea.com?subject=Write%20a%20Message" class="btn btn--outline-white">WRITE A MESSAGE</a>
+        <a href="#pricing" class="btn btn--white">DISCUSS PROJECT</a>
+      </div>
+
+      <nav class="footer__nav" aria-label="Footer Navigation">
+        <a href="#home">HOME</a>
+        <a href="#about">ABOUT ME</a>
+        <a href="#services">SERVICES</a>
+        <a href="#works">BLOG</a>
+        <a href="#contact">CONTACT</a>
+      </nav>
+
+      <div class="footer__bottom">
+        <p>Copyright &copy; 2026 Hire Alea</p>
+        <p>Design by TokoTema</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
